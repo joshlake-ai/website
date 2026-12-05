@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bring the Data Center to the Power // Josh Lake</title>
+  <meta name="description" content="A nearby power line is not the same as power you can use. Why modular compute changes where to build, and what it can’t fix.">
+  <meta property="og:title" content="Bring the Data Center to the Power">
+  <meta property="og:description" content="A nearby power line is not the same as power you can use. Why modular compute changes where to build, and what it can’t fix.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://joshlake.ai/writing/bring-the-data-center-to-the-power">
+  <meta property="og:image" content="https://joshlake.ai/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@jlake1">
+  <meta name="twitter:title" content="Bring the Data Center to the Power">
+  <meta name="twitter:description" content="A nearby power line is not the same as power you can use. Why modular compute changes where to build, and what it can’t fix.">
+  <meta name="twitter:image" content="https://joshlake.ai/images/og-image.jpg">
+  <meta name="author" content="Josh Lake">
+  <link rel="canonical" href="https://joshlake.ai/writing/bring-the-data-center-to-the-power">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <style>
+    :root {
+      --cream: #f7f5f0;
+      --ink: #1a1a1a;
+      --gold: #8b6914;
+      --gold-faint: rgba(139,105,20,0.06);
+      --gold-dim: rgba(139,105,20,0.15);
+      --gray-mid: #888;
+      --gray-soft: #555;
+      --serif: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'DM Sans', -apple-system, sans-serif;
+      --mono: 'Space Mono', 'Courier New', monospace;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--ink); background: var(--cream); line-height: 1.8; font-weight: 300; }
+    a { color: var(--gold); }
+
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 0 48px; background: rgba(247,245,240,0.95); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,26,26,0.06); }
+    .nav-inner { max-width: 800px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .nav-logo { font-family: var(--serif); font-size: 20px; font-weight: 600; letter-spacing: 1px; text-decoration: none; color: var(--ink); }
+    .nav-back { font-family: var(--sans); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; color: var(--gray-mid); transition: color 0.3s; }
+    .nav-back:hover { color: var(--gold); }
+
+    article { max-width: 720px; margin: 0 auto; padding: 140px 24px 100px; }
+
+    .post-meta { font-family: var(--mono); font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+    .post-meta::before { content: ''; width: 40px; height: 1px; background: var(--gold); }
+
+    h1 { font-family: var(--serif); font-size: 52px; font-weight: 300; line-height: 1.1; margin-bottom: 20px; letter-spacing: -0.5px; }
+
+    .post-subtitle { font-family: var(--serif); font-size: 22px; font-weight: 400; color: var(--gray-soft); margin-bottom: 48px; line-height: 1.4; font-style: italic; }
+
+    h2 { font-family: var(--serif); font-size: 32px; font-weight: 400; margin: 64px 0 20px; letter-spacing: -0.3px; }
+    h3 { font-family: var(--serif); font-size: 22px; font-weight: 400; margin: 40px 0 16px; }
+
+    p { font-size: 16px; margin-bottom: 24px; }
+
+    .callout { padding: 24px 28px; background: var(--gold-faint); border-left: 3px solid var(--gold); margin: 32px 0; font-size: 15px; line-height: 1.7; }
+
+    ol, ul { margin-bottom: 24px; padding-left: 24px; }
+    li { margin-bottom: 8px; font-size: 16px; }
+
+    strong { font-weight: 500; }
+    em { font-style: italic; }
+
+    .table-wrap { overflow-x: auto; margin: 32px 0; border: 1px solid rgba(26,26,26,0.08); border-radius: 4px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+    thead { background: var(--gold-faint); }
+    th { font-family: var(--sans); font-weight: 500; text-align: left; padding: 14px 18px; border-bottom: 2px solid var(--gold-dim); color: var(--ink); font-size: 11px; letter-spacing: 1px; text-transform: uppercase; }
+    td { padding: 16px 18px; border-bottom: 1px solid rgba(26,26,26,0.06); vertical-align: top; line-height: 1.55; color: var(--gray-soft); font-size: 14px; }
+    tbody tr:last-child td { border-bottom: none; }
+    td:first-child { font-weight: 500; color: var(--ink); font-family: var(--serif); font-size: 17px; line-height: 1.3; }
+
+    .pullquote { font-family: var(--serif); font-size: 26px; font-weight: 400; font-style: italic; line-height: 1.4; color: var(--ink); margin: 48px 0; padding: 0 24px; border-left: 3px solid var(--gold); }
+
+    .post-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid rgba(26,26,26,0.08); }
+    .post-footer p { font-size: 14px; color: var(--gray-mid); }
+    .post-footer a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold-dim); }
+
+    .signup-box { margin-top: 48px; padding: 32px; background: var(--gold-faint); border: 1px solid rgba(139,105,20,0.12); border-radius: 8px; }
+    .signup-label { font-family: var(--mono); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+    .signup-text { font-family: var(--sans); font-size: 14px; line-height: 1.8; color: var(--gray-soft); font-weight: 300; margin-bottom: 20px; }
+    .signup-form { display: flex; gap: 12px; align-items: flex-start; }
+    .signup-input { flex: 1; font-family: var(--sans); font-size: 14px; padding: 12px 16px; border: 1px solid rgba(26,26,26,0.15); border-radius: 4px; background: #fff; color: var(--ink); outline: none; transition: border-color 0.3s; }
+    .signup-input:focus { border-color: var(--gold); }
+    .signup-input::placeholder { color: var(--gray-mid); }
+    .signup-btn { font-family: var(--mono); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; background: var(--gold); color: #fff; border: none; border-radius: 4px; cursor: pointer; transition: all 0.3s; white-space: nowrap; }
+    .signup-btn:hover { background: #7a5c10; }
+    .signup-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .signup-msg { font-family: var(--sans); font-size: 13px; margin-top: 12px; display: none; }
+    .signup-msg.success { color: #0D9448; display: block; }
+    .signup-msg.error { color: #c82828; display: block; }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 36px; }
+      h2 { font-size: 26px; }
+      .post-subtitle { font-size: 18px; }
+      .pullquote { font-size: 20px; padding: 0 16px; }
+      article { padding: 100px 20px 60px; }
+      .nav { padding: 0 20px; }
+      .signup-form { flex-direction: column; }
+      .signup-btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-logo" href="/">JL</a>
+      <a class="nav-back" href="/#writing">All Writing</a>
+    </div>
+  </nav>
+
+  <article>
+
+    <div class="post-meta">December 2026</div>
+    <h1>Bring the Data Center to the Power</h1>
+    <p class="post-subtitle">What makes land actually powered, and what modular compute can do about it.</p>
+    <div class="callout"><strong>A power line running past a parcel is not power you can use.</strong> The line might be full at summer peak. The upgrades might take years. Or the capacity might belong to a customer whose agreement doesn’t transfer when the land changes hands.</div>
+
+    <p>When I worked in solar, I learned to ask a question that tended to cut through a lot of nice maps: what does the utility say we can actually connect, and when? Now I’m asking the same question in reverse. Instead of getting electricity onto the grid, I want to take it off the grid and turn it into useful compute.</p>
+
+    <h2>Pick the power before you pick the building</h2>
+    <p>The usual starting point is a site big enough for the eventual campus. Then you work backward to the power it needs. What if you start with the first block of power a utility can actually deliver instead?</p>
+    <p>Imagine one site can take 4 MW next year and another could take 20 MW after major upgrades. Those aren’t competing versions of the same project. One could serve a customer sooner; the other might win on scale. I’d evaluate the first block on its own merits and give the expansion its own timeline and budget. I wouldn’t count the later megawatts until the utility tells me what it takes to get them.</p>
+
+    <h2>Modular is a way to build, not a shipping container</h2>
+    <p>A factory-built unit can shorten the work you do in the field. But the advantage compounds only if the second site doesn’t send everyone back to a blank page. Standardize the electrical interface, the drawings, and the acceptance tests. Use off-the-shelf equipment where it works. Keep enough flexibility to swap vendors without redesigning the whole site.</p>
+    <p>The point isn’t to make every site identical. It’s to stop re-solving the same problems. If ten small sites need ten bespoke designs, you’ve multiplied the engineering work. If they share a design, each installation should teach you something that makes the next one faster.</p>
+
+    <h2>What I’d want in writing</h2>
+    <ol>
+      <li><strong>How much, where, and when?</strong> Firm operating megawatts at a specific delivery point are different from power available just for testing or during certain hours.</li>
+      <li><strong>What has to happen first?</strong> Get the upgrades, who pays for them, and the milestone that actually reserves capacity. In <a href="https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/dominion-documentation.pdf#page=2">Dominion’s published example</a>, an engineering authorization starts a study; a signed construction authorization is what reserves capacity. Ask your utility which document does that for your project.</li>
+      <li><strong>Can the next owner use it?</strong> If the development plan includes selling the site, confirm what transfers, what requires utility consent, and whether the buyer keeps the same capacity and terms.</li>
+    </ol>
+    <p>Then there’s fiber, local approval, cooling, and reliability. A pod won’t fix any of those. Nor is distributed compute right for every workload: if a customer needs one tightly coupled cluster, five separate sites aren’t a substitute for one big one.</p>
+    <p>But when the workload can be split, I like asking a smaller question first: <strong>what can run here sooner?</strong> That’s the bet I’m making with LightningDC. Start where the power is real, build what the first customer can use, and make the next one easier to build.</p>
+
+    <div class="signup-box">
+      <div class="signup-label">Enjoy this kind of writing?</div>
+      <p class="signup-text">I write about energy, AI, and building companies. Subscribe for occasional updates.</p>
+      <form class="signup-form" data-source="writing/bring-the-data-center-to-the-power" onsubmit="return handleSignup(event)">
+        <input type="email" class="signup-input" placeholder="you@example.com" required aria-label="Email address">
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAC_Cyx-FA4dfM_bL" data-theme="light" data-size="compact"></div>
+        <button type="submit" class="signup-btn">Subscribe</button>
+      </form>
+      <div class="signup-msg" aria-live="polite"></div>
+    </div>
+
+    <div class="post-footer">
+      <p><strong>Josh Lake</strong> is the founder of <a href="https://lightningdc.ai/">LightningDC</a> and writes about energy, AI infrastructure, and building companies.</p>
+      <p style="margin-top:16px">Find him on <a href="https://linkedin.com/in/lakejosh">LinkedIn</a> and <a href="https://x.com/jlake1">X</a>, or go back to <a href="/">joshlake.ai</a>.</p>
+    </div>
+  </article>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://joshlake.ai"},
+      {"@type": "ListItem", "position": 2, "name": "Writing", "item": "https://joshlake.ai/#writing"},
+      {"@type": "ListItem", "position": 3, "name": "Bring the Data Center to the Power"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Bring the Data Center to the Power",
+    "author": {
+      "@type": "Person",
+      "@id": "https://joshlake.ai/#person",
+      "name": "Josh Lake",
+      "url": "https://joshlake.ai"
+    },
+    "datePublished": "2026-12-05",
+    "dateModified": "2026-12-05",
+    "image": "https://joshlake.ai/images/og-image.jpg",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://joshlake.ai/writing/bring-the-data-center-to-the-power"
+    },
+    "description": "A nearby power line is not the same as power you can use. Why modular compute changes where to build, and what it can’t fix.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "joshlake.ai",
+      "url": "https://joshlake.ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://joshlake.ai/images/og-image.jpg"
+      }
+    }
+  }
+  </script>
+  <script>
+    async function handleSignup(e){
+      e.preventDefault();
+      const form=e.target,btn=form.querySelector('.signup-btn'),msg=form.parentElement.querySelector('.signup-msg'),email=form.querySelector('.signup-input').value.trim(),source=form.dataset.source||'unknown';
+      const tsInput=form.querySelector('[name="cf-turnstile-response"]');
+      const turnstileToken=tsInput?tsInput.value:'';
+      if(!turnstileToken){msg.textContent='Please complete the verification.';msg.className='signup-msg error';return false}
+      btn.disabled=true;btn.textContent='Sending...';msg.className='signup-msg';
+      try{
+        const res=await fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,turnstileToken,source})});
+        const data=await res.json();
+        if(data.success){msg.textContent="You're in. Welcome aboard.";msg.className='signup-msg success';form.querySelector('.signup-input').value='';if(window.turnstile)turnstile.reset(form.querySelector('.cf-turnstile'))}
+        else{msg.textContent=data.error||'Something went wrong. Try again.';msg.className='signup-msg error'}
+      }catch(err){msg.textContent='Network error. Please try again.';msg.className='signup-msg error'}
+      btn.disabled=false;btn.textContent='Subscribe';return false
+    }
+  </script>
+</body>
+</html>
