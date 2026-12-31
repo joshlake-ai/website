@@ -411,7 +411,10 @@ html.dark .topbooks{background:#222}
 .reader header,.reader footer{display:flex;align-items:center;justify-content:space-between;gap:16px;font:14px var(--sans)}
 .reader header{border-bottom:1px solid var(--rule);padding-bottom:22px;margin-bottom:55px}
 .reader h1{font:400 clamp(43px,6vw,67px)/1.02 var(--serif);letter-spacing:-.025em;text-wrap:balance}
-.reader .section-label{font-size:11px;letter-spacing:2px;margin:22px 0 40px}
+.reader .byline{margin:22px 0 40px;font:14px/1.7 var(--sans);color:var(--gray-soft);text-wrap:balance}
+.reader .byline span{display:inline-block}
+.reader .byline a,.reader .essay-body a{text-decoration:underline}
+.reader .byline a:hover,.reader .essay-body a:hover{color:var(--ink)}
 .reader .essay-body{font:18px/1.76 var(--sans);color:var(--gray-soft)}
 .reader p{margin-bottom:1.1em}
 .reader .essay-body p:nth-child(5){font-weight:500;color:var(--ink)}
@@ -484,17 +487,35 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
     "@type": "Person",
     "name": "Josh Lake",
     "url": "https://joshlake.ai/",
-    "@id": "https://joshlake.ai/#person"
+    "@id": "https://joshlake.ai/#person",
+    "jobTitle": "Founder and CEO",
+    "worksFor": {
+      "@type": "Organization",
+      "@id": "https://lightningdc.ai/#organization",
+      "name": "LightningDC",
+      "url": "https://lightningdc.ai/"
+    }
   },
   "datePublished": "2026-12-31",
   "dateModified": "2026-12-31",
   "wordCount": 250,
   "inLanguage": "en",
   "image": "https://joshlake.ai/images/og-image.jpg"
-}</script></head>
+}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Josh Lake", "item": "https://joshlake.ai/"},
+    {"@type": "ListItem", "position": 2, "name": "Writing", "item": "https://joshlake.ai/writing/"},
+    {"@type": "ListItem", "position": 3, "name": "Why Modular Compute Will Be Huge"}
+  ]
+}
+</script></head>
 <body class="essay-only"><article aria-labelledby="essay-heading" class="reader" id="why-modular-compute-will-be-huge" tabindex="-1">
-<header><a href="/#writing">← All writing</a><button aria-label="Toggle dark mode" class="theme-toggle" onclick="const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('theme', dark?'dark':'light')}catch{}" type="button">◐</button></header>
-<h1 id="essay-heading">Why Modular Compute Will Be Huge</h1><div class="section-label">Josh Lake   /   2 min read</div>
-<div class="essay-body"><p>At Elephant Energy, we often asked whether we could install a heat pump without upgrading a homeowner’s electrical panel.</p><p>These days I’m asking a similar question, only in megawatts. What can we build with the power we already have?</p><p>Take an electric truck depot. The owner may have secured power for a fleet that will take years to arrive. Could you run a small data center there, too?</p><p>Maybe. First, I’d want to know when the trucks charge, how fast the fleet is growing, and how much power the utility can commit after we’ve accounted for both. The trucks still have to leave fully charged at six every morning.</p><p>How soon can we count on that power? That’s speed to power. How soon can a customer run a workload? That’s speed to compute.</p><p>While a crew prepares the site and brings in fiber, a factory can build and test the data center modules. Once the modules arrive, you connect the power, cooling, and network, test everything together, and put the first GPUs to work.</p><p>Here’s the part I love. A site that’s too small for a giant campus might be just right for an AI company’s next cluster. And if the design works at one depot, you can take much of it to the next one.</p><p>Now add warehouses, factories, and sites next to solar farms.</p><p>Two hundred sites at five megawatts apiece add up to a gigawatt of facility power. That’s why I think modular compute will be huge.</p></div><footer><a href="/#writing">← All writing</a><a href="/#home">Josh Lake ↑</a></footer>
+<header><a href="/writing/">← All writing</a><button aria-label="Toggle dark mode" class="theme-toggle" onclick="const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('theme', dark?'dark':'light')}catch{}" type="button">◐</button></header>
+<h1 id="essay-heading">Why Modular Compute Will Be Huge</h1><p class="byline"><span><a rel="author" href="/">Josh Lake</a> · Founder and CEO of <a href="https://lightningdc.ai/">LightningDC</a></span> · <span><time datetime="2026-12-31">December 31, 2026</time> · 2 min read</span></p>
+<div class="essay-body"><p>At Elephant Energy, we often asked whether we could install a heat pump without upgrading a homeowner’s electrical panel.</p><p>These days I’m asking a similar question, only in megawatts. What can we build with the power we already have?</p><p>Take an <a href="https://lightningdc.ai/powered-sites/">electric truck depot</a>. The owner may have secured power for a fleet that will take years to arrive. Could you run a small data center there, too?</p><p>Maybe. First, I’d want to know when the trucks charge, how fast the fleet is growing, and how much power the utility can commit after we’ve accounted for both. The trucks still have to leave fully charged at six every morning.</p><p>How soon can we count on that power? That’s speed to power. How soon can a customer run a workload? That’s speed to compute.</p><p>While a crew prepares the site and brings in fiber, a factory can build and test the data center modules. Once the modules arrive, you connect the power, cooling, and network, test everything together, and put the first GPUs to work.</p><p>Here’s the part I love. A site that’s too small for a giant campus might be just right for an AI company’s next cluster. And if the design works at one depot, you can take much of it to the next one.</p><p>Now add warehouses, factories, and sites next to solar farms.</p><p>Two hundred sites at five megawatts apiece add up to a gigawatt of facility power. That’s why I think modular compute will be huge.</p></div><footer><a href="/writing/">← All writing</a><a href="/#home">Josh Lake ↑</a></footer>
 </article></body>
 </html>

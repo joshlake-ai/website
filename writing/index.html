@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing | Josh Lake</title>
+<meta name="description" content="Essays by Josh Lake on AI, energy, infrastructure, and building companies.">
+<meta name="author" content="Josh Lake">
+<link rel="canonical" href="https://joshlake.ai/writing/">
+<meta property="og:title" content="Writing | Josh Lake">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://joshlake.ai/writing/">
+<meta property="og:description" content="Essays by Josh Lake on AI, energy, infrastructure, and building companies.">
+<meta property="og:image" content="https://joshlake.ai/images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@jlake1">
+<script>try { if (localStorage.getItem('theme') === 'dark') document.documentElement.classList.add('dark'); } catch {}</script>
+<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🤖&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f7f5f0;
+    --ink: #1a1a1a;
+    --body: #3d3d3d;
+    --gold: #8b6914;
+    --rule: rgba(46,38,23,.15);
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'DM Sans', -apple-system, sans-serif;
+    --mono: 'Space Mono', 'Courier New', monospace;
+  }
+  html.dark { color-scheme: dark; --cream: #1a1a1a; --ink: #e8e4dc; --body: #c3c0b9; --gold: #d5ae55; --rule: rgba(232,228,220,.23); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: min(89%, 960px); margin: auto; padding: 32px 0 68px; background: var(--cream); color: var(--ink); font: 16px/1.6 var(--sans); }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+  header, footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px; color: var(--gold); }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 22px; }
+  footer { padding-top: 22px; }
+  header a:hover, footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+  .theme-toggle { background: none; color: var(--ink); border: 1px solid var(--rule); border-radius: 6px; cursor: pointer; font-size: 16px; width: 38px; height: 36px; }
+  .theme-toggle:hover { border-color: var(--gold); }
+  h1 { font: 400 clamp(52px, 9vw, 76px)/1.05 var(--serif); letter-spacing: -.025em; margin: 52px 0 12px; }
+  p { color: var(--body); }
+  ol { list-style: none; margin-top: 38px; border-top: 1px solid var(--rule); }
+  li { border-bottom: 1px solid var(--rule); }
+  li a { display: grid; grid-template-columns: 154px 1fr 26px; align-items: start; gap: 20px; padding: 25px 0; }
+  .date { color: var(--gold); font: 11px/1.7 var(--mono); letter-spacing: 1.2px; text-transform: uppercase; margin-top: 6px; }
+  .date span { display: block; color: var(--body); font: 13px/1.5 var(--sans); letter-spacing: normal; text-transform: none; }
+  h2 { font: 500 28px/1.16 var(--serif); text-wrap: balance; }
+  li p { font-size: 15px; margin-top: 7px; }
+  .arrow { color: var(--gold); font-size: 22px; line-height: 1.4; justify-self: end; }
+  li a:hover h2 { color: var(--gold); }
+  @media (max-width: 720px) {
+    body { padding: 22px 0 40px; }
+    h1 { margin-top: 34px; }
+    ol { margin-top: 28px; }
+    li a { grid-template-columns: 1fr 22px; gap: 7px 9px; padding: 20px 0; }
+    .date { grid-column: 1 / -1; margin: 0; }
+    h2 { font-size: 25px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Writing | Josh Lake",
+  "url": "https://joshlake.ai/writing/",
+  "description": "Essays by Josh Lake on AI, energy, infrastructure, and building companies.",
+  "author": {"@type": "Person", "@id": "https://joshlake.ai/#person", "name": "Josh Lake", "url": "https://joshlake.ai/"},
+  "inLanguage": "en"
+}
+</script>
+</head>
+<body id="top">
+<header><a href="/">← Josh Lake</a><button aria-label="Toggle dark mode" class="theme-toggle" onclick="const dark=document.documentElement.classList.toggle('dark');try{localStorage.setItem('theme', dark?'dark':'light')}catch{}" type="button">◐</button></header>
+<main>
+  <h1>Writing</h1>
+  <p>Essays on AI, energy, infrastructure, and building companies.</p>
+  <ol>
+    <li>
+      <a href="/writing/why-modular-compute-will-be-huge">
+        <div class="date"><time datetime="2026-12-31">December 2026</time></div>
+        <div><h2>Why Modular Compute Will Be Huge</h2>
+          <p>Can you put an AI cluster at a truck depot and still send every truck out fully charged at six in the morning?</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href="/writing/energy-to-abundance">
+        <div class="date"><time datetime="2026-10-09">October 2026</time></div>
+        <div><h2>The Path to 1 Trillion X Intelligence!</h2>
+          <p>Twelve thoughts on how electricity becomes intelligence, what that makes possible, and where we might get stuck.</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href="/writing/neo-electrification-company">
+        <div class="date"><time datetime="2026-06-08">June 2026</time></div>
+        <div><h2>A Neo-Electrification Company?</h2>
+          <p>What would change if one company took responsibility for the heat pump, the solar panels, and the rest of the house?</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href="/writing/not-all-tokens-are-equal">
+        <div class="date"><time datetime="2026-05-28">May 2026</time></div>
+        <div><h2>Not All Tokens Are Equal</h2>
+          <p>An AI assistant answering you now and a batch job running overnight put very different demands on the same power grid.</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href="/writing/panel-upgrade-myth">
+        <div class="date"><time datetime="2026-04-12">April 2026</time></div>
+        <div><h2>You Probably Don't Need a Panel Upgrade</h2>
+          <p>How to check whether your existing electrical panel has room for a heat pump or an EV charger before paying for an upgrade.</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href="/writing/electrification-sequencing">
+        <div class="date"><time datetime="2026-04-12">April 2026</time></div>
+        <div><h2>The Electrification Sequencing Problem</h2>
+          <p>When your water heater is on its last legs, how should that change the order in which you electrify your home?</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+    <li>
+      <a href="/writing/ai-at-a-startup">
+        <div class="date"><time datetime="2026-04-11">April 2026</time><span>Updated <time datetime="2026-08-19">August 2026</time></span></div>
+        <div><h2>This Is How I Would Implement AI at a 40-Person Startup</h2>
+          <p>What I learned bringing AI to Elephant Energy and how I’d approach it today with a team of 40.</p></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </li>
+  </ol>
+</main>
+<footer><a href="/">← Josh Lake</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

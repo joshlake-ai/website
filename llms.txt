@@ -26,6 +26,10 @@ Josh Lake is a serial entrepreneur, technologist, and builder. He is Founder and
 - URL: https://joshlake.ai/
 - Description: Josh Lake's personal site with full career history, companies, worldview, and contact information.
 
+### Writing
+- URL: https://joshlake.ai/writing/
+- Description: Josh Lake’s essays on AI, energy, infrastructure, and building companies.
+
 ### Why Modular Compute Will Be Huge
 - URL: https://joshlake.ai/writing/why-modular-compute-will-be-huge
 - Description: Josh Lake on speed to power, speed to compute, and the case for modular data centers.

@@ -2,6 +2,6 @@
 /worldview    /#worldview    302
 /books        /#books        302
 /connect      /#connect      302
-/writing      /#writing      302
+/writing      /writing/      301
 /stack        /#stack        302
-/writing/robots-electrification  /#writing  301
+/writing/robots-electrification  /writing/  301
