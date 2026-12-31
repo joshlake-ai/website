@@ -1,10 +1,10 @@
 # Josh Lake, joshlake.ai
 
-> Serial entrepreneur exploring a stealth idea at the intersection of speed to power, energy, and AI tokens. Colorado, USA.
+> Josh Lake is Founder and CEO of LightningDC. He writes about AI, energy, and infrastructure.
 
 ## About Josh Lake
 
-Josh Lake is a serial entrepreneur, technologist, and builder. He is currently exploring a stealth idea at the intersection of speed to power, energy, and AI tokens, including how power availability and flexibility shape the deployment and economics of AI compute. He is the founder of Electrify Everything Now (free home electrification calculators). He co-founded Elephant Energy, a home electrification platform, and served as its CTO for five years. Earlier in his career, he was Head of Operations at Nuro (autonomous delivery), COO of Evercar/Vision Fleet (shared EV fleets), and Sr. Program Manager at Amonix (concentrated solar, world-record CPV modules). He holds a B.S. in Materials Science & Engineering from MIT and a Mechanical Engineering certificate from Stanford.
+Josh Lake is a serial entrepreneur, technologist, and builder. He is Founder and CEO of LightningDC, which develops modular data centers with AI companies and neoclouds at sites with existing power. He co-founded Elephant Energy, a home electrification platform, and served as its CTO for five years. Earlier in his career, he was Head of Operations at Nuro (autonomous delivery), COO of Evercar/Vision Fleet (shared EV fleets), and Sr. Program Manager at Amonix (concentrated solar, world-record CPV modules). He holds a B.S. in Materials Science & Engineering from MIT and a Mechanical Engineering certificate from Stanford.
 
 ## Expertise
 
@@ -25,6 +25,10 @@ Josh Lake is a serial entrepreneur, technologist, and builder. He is currently e
 ### Homepage
 - URL: https://joshlake.ai/
 - Description: Josh Lake's personal site with full career history, companies, worldview, and contact information.
+
+### Why Modular Compute Will Be Huge
+- URL: https://joshlake.ai/writing/why-modular-compute-will-be-huge
+- Description: Josh Lake on speed to power, speed to compute, and the case for modular data centers.
 
 ### The Path to 1 Trillion X Intelligence!
 - URL: https://joshlake.ai/writing/energy-to-abundance
@@ -60,12 +64,12 @@ Josh Lake is a serial entrepreneur, technologist, and builder. He is currently e
 
 ## Companies Founded
 
-- Electrify Everything Now (https://electrifyeverythingnow.com), free calculators for home electrification costs and savings
+- LightningDC (https://lightningdc.ai/), modular data centers for AI companies and neoclouds
 - Elephant Energy (https://www.elephantenergy.com), home electrification platform (co-founder, former CTO)
 
 ## Contact
 
 - Email: josh@joshlake.ai
-- LinkedIn: https://linkedin.com/in/lakejosh
+- LinkedIn: https://www.linkedin.com/in/lakejosh/
 - X/Twitter: https://x.com/jlake1
 - GitHub: https://github.com/joshlake18
